@@ -13,4 +13,4 @@ class URLResponse(BaseModel):
     created_at: datetime
 
     class Config:
-        orm_mode = True  # allows Pydantic to work with SQLAlchemy models
+        from_attributes = True
